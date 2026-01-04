@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NutriScan - Goal Planner</title>
+  <link rel="stylesheet" href="goal.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Nutri<span>Scan</span></div>
+    <div class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+    <ul class="nav-links" id="nav-list">
+      <li class="user-greeting">Hi, <span id="userNameDisplay">Guest</span>!</li>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="diary.html">Diary</a></li>
+      <li><a href="dashboard.html" id="profileLink">My Profile</a></li>
+      <li><a href="goal.html">Goal</a></li>
+      <li><a href="#" id="logoutBtn">Logout</a></li>
+    </ul>
+  </nav>
+
+  <main class="goal-page">
+    <section class="goal-card">
+      <h2>Weight & Muscle Goal Planner</h2>
+      <p>Set your target and get personalized daily nutrition requirements.</p>
+      
+      <div class="goal-form">
+        <div class="field">
+          <label>Current Weight (kg)</label>
+          <input type="number" id="currentWeight" placeholder="Auto from profile" disabled>
+        </div>
+        <div class="field">
+          <label>Target Weight (kg)</label>
+          <input type="number" id="goalWeight" placeholder="e.g. 70">
+        </div>
+        <div class="field">
+          <label>Time Period (days)</label>
+          <input type="number" id="goalDays" placeholder="e.g. 90">
+        </div>
+        <div class="field">
+          <label>Goal Type</label>
+          <select id="goalType">
+            <option value="lose">Lose Weight</option>
+            <option value="gain">Gain Weight</option>
+            <option value="muscle">Build Muscle</option>
+          </select>
+        </div>
+        <button id="calcGoalBtn" class="btn-add-global">Calculate Plan</button>
+      </div>
+
+      <div class="goal-results">
+  <h3>Your Daily Targets</h3>
+  <p id="goalNote"></p>
+  <ul>
+    <li>Calories: <span id="goalCalories">0 kcal/day</span></li>
+    <li>Protein: <span id="goalProtein">0 g</span></li>
+    <li>Fats: <span id="goalFats">0 g</span></li>
+    <li>Fiber: <span id="goalFiber">0 g</span></li>
+  </ul>
+  <button id="saveGoalBtn" class="btn-add-global" style="margin-top: 20px; background-color: #28a745; display: none;">Save Goal to Profile</button>
+</div>
+    </section>
+  </main>
+
+  <script type="module" src="goal.js"></script>
+</body>
+</html>
